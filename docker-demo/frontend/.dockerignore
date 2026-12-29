@@ -1,0 +1,5 @@
+# docker-demo/frontend/.dockerignore
+
+node_modules/
+.vscode/
+npm-debug.log

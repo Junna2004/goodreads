@@ -1,0 +1,23 @@
+
+# List all the containers
+services:
+  backend:
+    # Build the backend image
+    build: ./backend
+    environment:
+      APP_ENV: development
+    volumes:
+      - starts_data:/app/data
+
+  frontend:
+    # Build the frontend image
+    build: ./frontend
+    environment:
+      API_URL: http://backend:8080
+    # Frontend depends on backend
+    depends_on:
+      - backend
+
+# Define named volumes
+volumes:
+  starts_data:

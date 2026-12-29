@@ -1,0 +1,7 @@
+#goodreads-backend/.dockerignore
+target/
+logs/
+.git/
+.idea/
+.vscode/
+*.iml
