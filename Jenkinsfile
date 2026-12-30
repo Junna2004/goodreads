@@ -1,5 +1,5 @@
 pipeline{
-    agent any{
+    agent any
         DOCKER_ID='junnab23'
         BACKEND="${DOCKER_ID}/goodreads-backend"
         FRONTEND="${DOCKER_ID}/goodreads-frontend"
@@ -26,5 +26,5 @@ pipeline{
                 }
             }
         }
-    }
+    
 }
