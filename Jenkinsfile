@@ -13,7 +13,7 @@ pipeline {
         }
         stage('Build') {
             steps {
-                sh 'docker build -t $BACKEND:$BUILD_NUMBER ./goodreads_backend'
+                sh 'docker build -t $BACKEND:$BUILD_NUMBER ./Goodreads_backend'
                 sh 'docker build -t $FRONTEND:$BUILD_NUMBER ./goodreads-frontend'
             }
         }
